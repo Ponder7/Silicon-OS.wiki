@@ -1,0 +1,2 @@
+Silicon OS is a whole operating system all in 10MB or less written in Python. This will result in much better performance. Silicon OS is coming in 2022. 
+[Developer's website] (https://sites.google.com/view/ponder7/home)
